@@ -5,6 +5,10 @@ If you not watch any videos below, please watch them first.
 * https://www.youtube.com/watch?v=E11XsrBdzcg
 * https://www.youtube.com/results?search_query=msfs+2020+google+maps
 
+## App is working but google map not show
+Please watch the videos here and make sure MSFS2020 setup properly. You must disable the rolling cache and clear it.
+* https://youtu.be/Lk7GK5XLTt8
+* https://www.youtube.com/watch?v=E11XsrBdzcg
 
 ## Restore to bing map
 If you click "Stop" button, then it will stop and restore the system.
