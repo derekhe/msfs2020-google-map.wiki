@@ -13,3 +13,8 @@ Similar issue is https://github.com/derekhe/msfs2020-google-map/issues/54
 Please delete the hosts file in C:\Windows\System32\drivers\etc
 ### Antivirus
 Please disable or antivirus or add exception for the file
+
+### Slow loading time
+
+You can try start MSFS2020 into main menu and then start this mod.
+If you still have this issue, please switch another Google server.
