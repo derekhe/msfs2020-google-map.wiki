@@ -5,6 +5,8 @@ If you not watch any videos below, please watch them first.
 * https://www.youtube.com/watch?v=E11XsrBdzcg
 * https://www.youtube.com/results?search_query=msfs+2020+google+maps
 
+NOTE: If are using cracked version MSFS, it is not supported! Don't raise any issue here. Only genuine version is supported. 
+
 ## App is working but google map not show
 Please watch the videos here and make sure MSFS2020 setup properly. You must disable the rolling cache and clear it.
 * https://youtu.be/Lk7GK5XLTt8
