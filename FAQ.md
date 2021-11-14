@@ -12,7 +12,12 @@ Please watch the videos here and make sure MSFS2020 setup properly. You must dis
 * https://youtu.be/Lk7GK5XLTt8
 * https://www.youtube.com/watch?v=E11XsrBdzcg
 
-## Restore to bing map
+## Connection lost, bandwidth is too slow
+If you click "Stop" button, then it will stop and restore the system.
+DO NOT close the command line window (blank window) directly.
+If you still have issue, try delete the host file in C:\Windows\System32\drivers\etc
+
+## Restore to Bing map
 If you click "Stop" button, then it will stop and restore the system.
 DO NOT close the command line window (blank window) directly.
 If you still have issue, try delete the host file in C:\Windows\System32\drivers\etc
