@@ -27,6 +27,8 @@ DO NOT close the command line window (blank window) directly.
 If you still have issue, try delete the host file in C:\Windows\System32\drivers\etc
 
 ## Host related issue
+Related issue:
+* OSError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
 
 This may cause by:
 ### Damaged hosts file by other program
