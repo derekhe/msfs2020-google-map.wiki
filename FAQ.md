@@ -9,7 +9,7 @@ NOTE: If are using cracked version MSFS, it is not supported! Don't raise any is
 
 ## App is working but google map not show
 Please watch the videos here and make sure MSFS2020 setup properly. You must disable the rolling cache and clear it.
-* https://youtu.be/Lk7GK5XLTt8
+* https://youtu.be/Lk7GK5XLTt8?t=164
 * https://www.youtube.com/watch?v=E11XsrBdzcg
 
 ## Connection lost, bandwidth is too slow
