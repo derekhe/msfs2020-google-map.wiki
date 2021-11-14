@@ -59,6 +59,10 @@ App should restore to bing map when it close, if not, please delete The followin
 
 Some virus app reports errors and when in game it promote for https certificate error. If so, please add the folder to whitelist and accept the certificate error. The software is totally open source and you can check every piece of code here: https://github.com/derekhe/msfs2020-google-map
 
+# "nginx not found" error
+
+Don't care about this error. It just try to kill "nginx", if no nginx is found it reports that error. I can't prevent this as it is from system.
+
 ## Can and can't
 
 Can:
