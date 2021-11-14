@@ -13,9 +13,13 @@ Please watch the videos here and make sure MSFS2020 setup properly. You must dis
 * https://www.youtube.com/watch?v=E11XsrBdzcg
 
 ## Connection lost, bandwidth is too slow
-If you click "Stop" button, then it will stop and restore the system.
-DO NOT close the command line window (blank window) directly.
-If you still have issue, try delete the host file in C:\Windows\System32\drivers\etc
+If you click "Stop" button, then it will stop and restore the system. So next time you goto MSFS2020 without running this mod should be Bing map.
+If you have issue with "Connection lost, bandwidth is too slow" it means the "hosts" file in side "C:\Windows\System32\drivers\etc" still have the following lines:
+
+* 127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
+* 127.0.0.1 khstorelive.azureedge.net
+
+Please try to delete them and restart MSFS2020 or computer, it should return to normal.
 
 ## Restore to Bing map
 If you click "Stop" button, then it will stop and restore the system.
