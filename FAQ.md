@@ -27,8 +27,6 @@ DO NOT close the command line window (blank window) directly.
 If you still have issue, try delete the host file in C:\Windows\System32\drivers\etc
 
 ## Host related issue
-Related issue:
-* OSError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
 
 This may cause by:
 ### Damaged hosts file by other program
@@ -47,6 +45,8 @@ You can try start MSFS2020 into main menu and then start this mod.
 If you still have this issue, please switch another Google server.
 
 ## 443 port is occupied
+Related issue:
+* OSError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
 
 Please watch video here to kill any software using 443: https://www.youtube.com/watch?v=GMcptMj4jx8
 
