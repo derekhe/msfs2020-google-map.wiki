@@ -41,8 +41,8 @@ Please watch video here to kill any software using 443: https://www.youtube.com/
 
 App should restore to bing map when it close, if not, please delete The following two lines in the C:\Windows\System32\drivers\etc\hosts file:
 
-127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
-127.0.0.1 khstorelive.azureedge.net
+* 127.0.0.1 kh.ssl.ak.tiles.virtualearth.net
+* 127.0.0.1 khstorelive.azureedge.net
 
 ## Virus report and https certificate error
 
