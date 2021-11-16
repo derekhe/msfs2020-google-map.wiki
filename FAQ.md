@@ -1,9 +1,10 @@
 Here I listed common problems you may facing and help you troubleshooting. If not help at all, please post an issue. 
 If you not watch any videos below, please watch them first.
 
-* https://youtu.be/Lk7GK5XLTt8
+* https://www.youtube.com/watch?v=HqaD2y7HA6o
 * https://www.youtube.com/watch?v=E11XsrBdzcg
 * https://www.youtube.com/results?search_query=msfs+2020+google+maps
+* https://youtu.be/Lk7GK5XLTt8
 
 NOTE: If are using cracked version MSFS, it is not supported! Don't raise any issue here. Only genuine version is supported. 
 
