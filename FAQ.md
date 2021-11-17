@@ -34,7 +34,7 @@ This may cause by:
 Similar issue is https://github.com/derekhe/msfs2020-google-map/issues/54
 Please delete the hosts file in C:\Windows\System32\drivers\etc
 
-### Antivirus
+## Antivirus
 Please disable or antivirus or add exception rule for the file
 
 ### Read only permission
@@ -62,7 +62,7 @@ App should restore to bing map when it close, if not, please delete The followin
 
 Some virus app reports errors and when in game it promote for https certificate error. If so, please add the folder to whitelist and accept the certificate error. The software is totally open source and you can check every piece of code here: https://github.com/derekhe/msfs2020-google-map
 
-# "nginx not found" error
+## "nginx not found" error
 
 Don't care about this error. It just try to kill "nginx", if no nginx is found it reports that error. I can't prevent this as it is from system.
 
