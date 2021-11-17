@@ -35,7 +35,8 @@ Similar issue is https://github.com/derekhe/msfs2020-google-map/issues/54
 Please delete the hosts file in C:\Windows\System32\drivers\etc
 
 ## Antivirus
-Please disable or antivirus or add exception rule for the file
+Please disable or antivirus or add exception rule for the file. One example is here: https://github.com/derekhe/msfs2020-google-map/issues/66#issuecomment-971497944
+
 
 ### Read only permission
 Set the hosts file as not read only
