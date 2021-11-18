@@ -1,6 +1,6 @@
 Welcome to MSFS2020 Google Map replacement
 
-** Before you use the software, please understand the following. If you don't understand or not accept it, you should not use this mod. **
+****Before you use the software, please understand the following. If you don't understand or not accept it, you should not use this mod.****
 
 # How this mod works
 
