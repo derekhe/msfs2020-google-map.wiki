@@ -11,7 +11,7 @@ This mod hijack the bing map traffic from MSFS2020 and returns google images bac
 * Download the zip file from release page, unzip the folder into D:\msfs2020-google-map (you can use other folder). NOT the community folder.
 * Right click the Run.bat to run as Administrator
 * Click the "Run" button to run the mod
-* Start MSFS2020, you may experience longer loading time sometimes, please be patient
+* Start MSFS2020, you may experience longer loading time sometimes, please be patient (if you it hangs for a long time, please try run MSFS2020 Before this mod)
 * Enjoy
 * Close MSFS2020
 * Click "Stop" button to stop the mod (**IMPORTANT: if you don't click it, the next time you start MSFS2020 will cause issue**)
