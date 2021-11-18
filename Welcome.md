@@ -12,6 +12,10 @@ This mod hijack the bing map traffic from MSFS2020 and returns google images bac
 * Right click the Run.bat to run as Administrator
 * Click the "Run" button to run the mod
 * Start MSFS2020, you may experience longer loading time sometimes, please be patient (if you it hangs for a long time, please try run MSFS2020 Before this mod)
+* Setup DATA in "General Options" as
+ >  All Data Connection set to "ON"
+
+ >  Rolling cache off, click "Delete rolling cache file" once to clear previous cache
 * Enjoy
 * Close MSFS2020
 * Click "Stop" button to stop the mod (**IMPORTANT: if you don't click it, the next time you start MSFS2020 will cause issue**)
