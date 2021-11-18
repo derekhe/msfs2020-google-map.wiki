@@ -22,7 +22,7 @@ If you still not sure, please watch the videos here:
 * https://youtu.be/Lk7GK5XLTt8
 
 
-# Uninstall
+# Uninstallation
 
 This mod don't need any uninstall. Please every time press the "Stop" button before you exit it, so the mod can restore the hosts file.
 
