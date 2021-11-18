@@ -2,13 +2,37 @@ Welcome to MSFS2020 Google Map replacement
 
 Before you use the software, please understand the following. If you don't understand or not accept it, you should not use this mod.
 
-## How this mod works
+# How this mod works
 
 This mod hijack the bing map traffic from MSFS2020 and returns google images back to MSFS2020. It will change the hosts file when running the mod and returns it back.
 
+# Installation
+
+* Download the zip file from release page, unzip the folder into D:\msfs2020-google-map (you can use other folder). NOT the community folder.
+* Right click the Run.bat to run as Administrator
+* Click the "Run" button to run the mod
+* Click "Stop" button to stop the mod (**IMPORTANT: if you don't click it, the next time you start MSFS2020 will cause issue**)
+* Close the app
+
+If you still not sure, please watch the videos here:
+
+* https://www.youtube.com/watch?v=HqaD2y7HA6o
+* https://www.youtube.com/watch?v=E11XsrBdzcg
+* https://www.youtube.com/results?search_query=msfs+2020+google+maps
+* https://youtu.be/Lk7GK5XLTt8
+
+
+# Uninstall
+
+This mod don't need any uninstall. Please every time press the "Stop" button before you exit it, so the mod can restore the hosts file.
+
+If you experience issues like MSFS2020 saying "Low bandwidth" issue, it is caused by the two entries in "hosts" file not removed. Please remove the two lines mentioned in below.
+
+# Impact to your system
+
 ## Man in the middle attack
 
-Yes, the full mechanize is hijack the bing map, usually it is called Man in the middle attack.
+Yes, the full mechanize is hijack the bing map, usually it is called Man in the middle attack. Don't worry about it because it only hijack the bing map data. Other apps are not affected.
 
 ## Hosts changes
 
