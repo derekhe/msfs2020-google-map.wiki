@@ -52,3 +52,8 @@ So that the traffic to these servers will redirect to the mod to give you google
 You will see a pop up window saying untrusted SSL warning, that is because to provide fake https needs a certificate. I can't make a real certificate, so had to use a self signed certificate, which means it is untrusted. 
 
 In 99.99% cases, it is safe. The risk is installation a untrusted SSL certificate in your system will have security impact if someone also use the same certificate to hijack your traffic.
+
+# I can't make it work
+
+First check out the faq page: https://github.com/derekhe/msfs2020-google-map/wiki/Welcome
+If still, please raise an issue.
