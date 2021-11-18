@@ -4,7 +4,7 @@ Before you use the software, please understand the following. If you don't under
 
 # How this mod works
 
-This mod hijack the bing map traffic from MSFS2020 and returns google images back to MSFS2020. It will change the hosts file when running the mod and returns it back.
+This mod hijack the bing map traffic from MSFS2020 and returns google images back to MSFS2020. It will change the hosts file, when running the mod and returns it back.
 
 # Installation
 
