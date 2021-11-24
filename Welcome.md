@@ -18,7 +18,7 @@ This mod hijack the bing map traffic from MSFS2020 and returns google images bac
  >  Rolling cache off, click "Delete rolling cache file" once to clear previous cache
 * Enjoy
 * Close MSFS2020
-* Click "Stop" button to stop the mod (**IMPORTANT: if you don't click it, the next time you start MSFS2020 will cause issue**)
+* Click "Stop" button to stop the mod (**IMPORTANT: if you don't click it, the next time you start MSFS2020 will cause issue. But don't worry if you didn't click it, you can start it again and stop it to restore your hosts files**)
 * Close the app
 
 If you still not sure, please watch the videos here:
