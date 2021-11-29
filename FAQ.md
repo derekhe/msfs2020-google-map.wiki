@@ -13,6 +13,10 @@ Please watch the videos here and make sure MSFS2020 setup properly. You must dis
 * https://youtu.be/Lk7GK5XLTt8?t=164
 * https://www.youtube.com/watch?v=E11XsrBdzcg
 
+## Stuck at 50%
+
+Please try to start the mod before starting msfs2020. If it stuck at 50%, please have a look if any pop up window showing certificate issue, and allow it.
+
 ## Connection lost, bandwidth is too slow
 If you click "Stop" button, then it will stop and restore the system. So next time you goto MSFS2020 without running this mod should be Bing map.
 If you have issue with "Connection lost, bandwidth is too slow" it means the "hosts" file in side "C:\Windows\System32\drivers\etc" still have the following lines:
