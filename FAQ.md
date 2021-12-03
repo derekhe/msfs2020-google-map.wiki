@@ -34,6 +34,12 @@ If you still have issue, try delete the host file in C:\Windows\System32\drivers
 ## Host related issue
 
 This may cause by:
+
+## Host not found
+
+* Check if you have C:\Windows\System32\drivers\etc\hosts file, if not, create a new empty one using notepad
+* If you install windows in another disk, please try: https://github.com/derekhe/msfs2020-google-map/issues/128#issuecomment-982606827
+
 ### Damaged hosts file by other program
 Similar issue is https://github.com/derekhe/msfs2020-google-map/issues/54
 Please delete the hosts file in C:\Windows\System32\drivers\etc
