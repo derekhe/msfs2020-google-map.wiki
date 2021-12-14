@@ -19,6 +19,9 @@ Please try to start the mod before starting msfs2020. If it stuck at 50%, please
 
 For anyone stuck on 50% on the loading screen. The best way to fix that in my opinion, is to use alt enter right after starting up MSFS. (with this mod running, of course). This will make the windowed mode come on, and let you see if/when that certificate pops up in the background. That's what's getting in the way of the loading to finish. Click accept button, an then you can open the sim up to full screen. This should stop that loading freeze on half when it occurs. I just figured this out last night. Let's see if it happens in the future, so far, it's working. I only loaded up twice. I think most people having the problem are not seeing behind MSFS screens. That was my problem!
 
+This pop up window looks like this:
+![https://user-images.githubusercontent.com/1734077/146016113-6da9ace5-82d3-4372-8a0f-d140fad56e71.png](https://user-images.githubusercontent.com/1734077/146016113-6da9ace5-82d3-4372-8a0f-d140fad56e71.png)
+
 ## Connection lost, bandwidth is too slow
 If you click "Stop" button, then it will stop and restore the system. So next time you goto MSFS2020 without running this mod should be Bing map.
 If you have issue with "Connection lost, bandwidth is too slow" it means the "hosts" file in side "C:\Windows\System32\drivers\etc" still have the following lines:
